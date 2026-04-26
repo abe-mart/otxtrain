@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Dataset files (can be large; regenerate with make_dataset.py or prepare_weed_dataset.py)
+data/
+
+# Training outputs and model checkpoints
+outputs/
+
+# Claude Code project files
+.claude/
